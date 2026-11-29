@@ -1,0 +1,10 @@
+{
+  "program_id": "community-morning",
+  "recordings": [
+    {"unit_id": "A", "frames": 8000, "sample": 120},
+    {"unit_id": "B", "frames": 12000, "sample": -240}
+  ],
+  "advance_frames": [9000, 11000],
+  "stop_after_frames": 1000,
+  "replay_frames": [7999, 8000, 19999, 20000]
+}
